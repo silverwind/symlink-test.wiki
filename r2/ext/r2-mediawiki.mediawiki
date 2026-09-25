@@ -1,0 +1,3 @@
+= R2 MediaWiki Extension =
+
+R2-EXT-MEDIAWIKI-20260925
